@@ -18,12 +18,12 @@ Ans:-
 Q4.How is this solution unique? How does it relate to existing solutions on the market? What are 5 solutions similar or related to what you want to do in the Google Play Store. Do the research and know that you are probably not reinventing the wheel!
   
 Ans:-  
-    -The proposed algorithm will analyse an input paragraph and generate a paraphrased summary for the same 
+    * The proposed algorithm will analyse an input paragraph and generate a paraphrased summary for the same 
 variable sized paragraphs.
-    -The summarising technique will involve the PAT (Paraphrase Analysing Technique) Algorithm involving String Matching Technique and Sorting technique to analyse potential words and sort them on the basis of maximum frequency among words constituting the respective paragraph
+    * The summarising technique will involve the PAT (Paraphrase Analysing Technique) Algorithm involving String Matching Technique and Sorting technique to analyse potential words and sort them on the basis of maximum frequency among words constituting the respective paragraph.
   
   There are existing 2 apps in GooglePlay Store which are having the same objective, but our app functions on a self-made algorithm(PAT) which analyses the paragraphs differently and provides much accurate result as a summary.
-  1.Summly
+  * 1.Summly
   Available on Google Play Store.
   Generates summary on basis of Text inputted.
   Input technique: Copy-Paste , Type
@@ -33,7 +33,7 @@ variable sized paragraphs.
   Output (summarised Text) cannot be copied.
   Not accurate.
   
-  2.Summarize
+  * 2.Summarize
   Available on Google Play Store.
   Generates summary on basis of Text inputted.
   Input technique:Provides Feeds
@@ -48,8 +48,8 @@ variable sized paragraphs.
 Q5.What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
     
 Ans:-
-    -Mainly will be using  API's related to Text reading and speaking at the end of summary
-    -Android studio will be used to develop app
-    -InBuild functions and program based on PAT Algorithm(Based on frequency of words in paragraph particularly 
+     * Mainly will be using  API's related to Text reading and speaking at the end of summary
+     * Android studio will be used to develop app
+     * InBuild functions and program based on PAT Algorithm(Based on frequency of words in paragraph particularly 
     nouns and verbs) will be made for the app.
    
