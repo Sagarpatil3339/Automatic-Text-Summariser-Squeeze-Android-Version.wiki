@@ -1,0 +1,1 @@
+![](https://github.com/Sagarpatil3339/Automatic-Text-Summariser-Squeeze-/blob/master/Pen%20and%20paper%20design.jpg)
